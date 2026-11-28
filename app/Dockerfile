@@ -20,7 +20,7 @@ RUN npm run build && npm prune --omit=dev
 # ---------------------------------------------------------------------------
 # Runtime: distroless (no shell, no package manager), non-root user
 # ---------------------------------------------------------------------------
-FROM gcr.io/distroless/nodejs26-debian13:nonroot@sha256:1d736cf8b5716c07a245301f92717143215d248fd55771ee1936ef4b3302e531
+FROM gcr.io/distroless/nodejs26-debian13:nonroot@sha256:a84242e747fbb5aaaa0180c273b6f7130ca34b3300082192ef58eea96089eb3c
 WORKDIR /app
 
 ENV NODE_ENV=production \
