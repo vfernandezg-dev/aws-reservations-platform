@@ -1,6 +1,6 @@
 # Jenkins controller with the Terraform toolchain baked in and configured as
 # code (JCasC + Job DSL). Tool versions are pinned and checksum-verified.
-FROM jenkins/jenkins:2.580.2-lts-jdk21@sha256:74401de6a6f92e1afe1b02d1c8e3d0c33f263bfb5275dd8813f9150355f2367b
+FROM jenkins/jenkins:2.580.3-lts-jdk21@sha256:161ec15b027ea80911256552191034bf2aaede1aa39dd06ca1fef60d9b585be5
 
 ARG TERRAFORM_VERSION=1.17.2
 ARG TFLINT_VERSION=0.66.0
